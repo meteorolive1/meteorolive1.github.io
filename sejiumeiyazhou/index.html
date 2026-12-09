@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色久美亚州二区二久_色久美亚州二区二久品牌美学_色久美亚州二区二久生活方式</title>
+<meta name="description" content="色久美亚州二区二久是专注东方色彩美学与生活质感的内容品牌，围绕色彩、空间、日常器物与地域文化，分享真实可感的审美体验与选品思路。">
+<meta name="keywords" content="色久美亚州二区二久,色彩美学,生活质感,东方审美,器物选品">
+<meta name="renderer" content="webkit">
+<link rel="canonical" href="https://www.sejiumei-aesthetic.com/">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-dark:#1d3f43;
+  --brand-light:#e6efee;
+  --accent:#c98a4b;
+  --accent-soft:#f4e6d6;
+  --ink:#1f2b2d;
+  --ink-soft:#4a5a5c;
+  --line:#d7e0df;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,63,67,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip-link:focus{left:8px;top:8px}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,249,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-size:1.18rem;font-weight:700;letter-spacing:.5px;color:var(--brand-dark);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:8px 12px;border-radius:999px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:9px 14px;font-size:.92rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 58%,#3f7a76 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,138,75,.42),transparent 68%);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;
+  padding:76px 0 84px;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.32;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#f4d9b4}
+.hero-lead{margin-top:18px;font-size:1.02rem;color:#dcebea;max-width:560px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-tags span{
+  font-size:.82rem;padding:6px 14px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.34);color:#eaf4f3;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:999px;font-size:.95rem;font-weight:600;
+  cursor:pointer;border:none;transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,138,75,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,138,75,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:0 22px 50px rgba(0,0,0,.3);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;color:var(--brand-dark);
+  border-radius:12px;padding:12px 18px;font-size:.85rem;box-shadow:var(--shadow);
+  border-left:4px solid var(--accent);
+}
+
+/* 通栏数据 */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:30px 0;text-align:center}
+.stat-num{font-size:1.7rem;font-weight:800;color:var(--brand)}
+.stat-label{font-size:.86rem;color:var(--ink-soft)}
+
+/* 通用 section */
+.section{padding:74px 0}
+.section-alt{background:var(--card)}
+.section-head{max-width:760px;margin-bottom:40px}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);line-height:1.4}
+.section-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:4px;background:var(--accent);margin-top:14px;
+}
+.section-head p{margin-top:16px;color:var(--ink-soft);font-size:.97rem}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:46px;align-items:center}
+.about-text p{margin-bottom:16px;color:var(--ink-soft);font-size:.98rem}
+.about-text p strong{color:var(--brand-dark)}
+.about-list li{
+  position:relative;padding-left:22px;margin-bottom:10px;color:var(--ink-soft);font-size:.95rem;
+}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--accent);
+}
+.about-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+
+/* 色彩卡片 */
+.color-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.color-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.color-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.color-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.color-card:hover img{transform:scale(1.04)}
+.color-body{padding:20px 20px 24px}
+.color-body h3{font-size:1.06rem;color:var(--brand-dark);margin-bottom:8px}
+.color-body p{font-size:.9rem;color:var(--ink-soft)}
+.swatches{display:flex;gap:6px;margin-top:14px}
+.swatches i{width:22px;height:22px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.06)}
+.tag{
+  display:inline-block;font-size:.74rem;padding:3px 10px;border-radius:999px;
+  background:var(--accent-soft);color:#8a5a25;margin-bottom:10px;
+}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filter-btn{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-soft);font-size:.9rem;cursor:pointer;transition:all .22s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.search-row input{
+  flex:1 1 260px;padding:12px 18px;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:var(--card);color:var(--ink);outline:none;transition:border-color .22s,box-shadow .22s;
+}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,93,98,.14)}
+.search-row .btn-primary{padding:12px 24px}
+.result-tip{font-size:.88rem;color:var(--ink-soft);margin-bottom:18px;min-height:1.4em}
+
+/* 文章卡片 */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;display:flex;flex-direction:column;gap:12px;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.article-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.article-card.hidden{display:none}
+.article-card h3{font-size:1.05rem;color:var(--brand-dark);line-height:1.5}
+.article-card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7b8c8e;border-top:1px dashed var(--line);padding-top:12px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:none;background:transparent;
+  cursor:pointer;font-size:.85rem;color:var(--ink-soft);transition:color .2s,transform .2s;padding:4px 6px;border-radius:8px;
+}
+.like-btn:hover{color:var(--accent)}
+.like-btn.liked{color:var(--accent);font-weight:700}
+.like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;margin-bottom:30px}
+.tl-item::before{
+  content:"";position:absolute;left:-28px;top:6px;width:14px;height:14px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.tl-item h3{font-size:1rem;color:var(--brand-dark);margin-bottom:6px}
+.tl-date{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.5px}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin-top:6px}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:18px 20px;font-size:.97rem;font-weight:600;color:var(--brand-dark);
+  background:transparent;border:none;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:transform .3s;color:var(--accent);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 20px}
+.faq-item.open .faq-a{padding-bottom:18px}
+.faq-a p{font-size:.91rem;color:var(--ink-soft)}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;padding:48px 36px;text-align:center}
+.subscribe h2{font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.subscribe p{margin-top:12px;color:#d7e8e7;font-size:.95rem}
+.sub-form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.sub-form input{
+  padding:13px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;min-width:250px;outline:none;
+}
+.sub-form input::placeholder{color:#c6dcdb}
+.sub-form input:focus{border-color:var(--accent);background:rgba(255,255,255,.2)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+.site-footer{background:var(--brand-dark);color:#c8dbda;padding:56px 0 26px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;margin-bottom:36px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer li{margin-bottom:9px}
+.site-footer a{color:#c8dbda;transition:color .2s}
+.site-footer a:hover{color:#f4d9b4}
+.footer-desc{max-width:320px;line-height:1.8}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;color:#8fb0ae}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--brand-dark)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:56px 0 66px}
+  .hero-figure{order:-1}
+  .hero-badge{left:10px;bottom:-16px}
+  .about-grid{grid-template-columns:1fr;gap:32px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;background:var(--card);
+    border-bottom:1px solid var(--line);padding:12px 6vw 18px;gap:4px;
+    box-shadow:0 12px 24px rgba(29,63,67,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 14px;border-radius:10px}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:22px;padding:24px 0}
+  .section{padding:52px 0}
+  .subscribe{padding:36px 20px}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .footer-bottom{flex-direction:column}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"色久美亚州二区二久",
+  "alternateName":"色久美亚州二区二久美学",
+  "url":"https://www.sejiumei-aesthetic.com/",
+  "description":"色久美亚州二区二久专注东方色彩美学与生活质感内容，涵盖色彩解析、器物选品、空间搭配与地域文化观察。",
+  "slogan":"让颜色回到它该在的地方",
+  "foundingDate":"2019-04-12",
+  "address":{"@type":"PostalAddress","addressLocality":"杭州","addressRegion":"浙江","addressCountry":"CN"},
+  "sameAs":["https://www.sejiumei-aesthetic.com/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">色久美亚州二区二久<span>美学</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#palette">色彩体系</a></li>
+        <li><a href="#journal">审美手记</a></li>
+        <li><a href="#timeline">品牌纪事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">订阅联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1>色久美亚州二区二久：<em>让颜色回到它该在的地方</em></h1>
+        <p class="hero-lead">色久美亚州二区二久是一个以东方色彩为起点、以真实生活为落点的内容品牌。我们走进街区、工坊与日常居所，记录颜色的来处，也记录它被使用时的样子。</p>
+        <div class="hero-tags">
+          <span>色彩解析</span>
+          <span>器物选品</span>
+          <span>空间搭配</span>
+          <span>地域观察</span>
+          <span>生活质感</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#palette">浏览色彩体系</a>
+          <a class="btn btn-ghost" href="#journal">阅读审美手记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="色久美亚州二区二久品牌空间中自然光下的木质家具与青灰色墙面" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">色久美亚州二区二久 · 2026 冬季主题</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="品牌数据">
+    <div class="container stats-grid">
+      <div><div class="stat-num">12</div><div class="stat-label">组原创色彩档案</div></div>
+      <div><div class="stat-num">186</div><div class="stat-label">件入选生活器物</div></div>
+      <div><div class="stat-num">34</div><div class="stat-label">次线下走访记录</div></div>
+      <div><div class="stat-num">7</div><div class="stat-label">年持续内容沉淀</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <div class="section-head" style="margin-bottom:24px">
+          <h2>色久美亚州二区二久是谁</h2>
+        </div>
+        <p>色久美亚州二区二久创立于 2019 年，最初只是一份关于<strong>城市街区颜色</strong>的私人观察笔记。几年下来，这份笔记长成了一个有编辑、有摄影师、有器物买手的小团队。我们坚持一件事：不做凭空想象的美学，只写看得见、摸得着、用得上的颜色。</p>
+        <p>我们把工作拆成三块。第一块是<strong>看</strong>，去老街、染坊、陶窑、菜市场，记录真实存在的色彩关系；第二块是<strong>选</strong>，从大量器物里挑出经得起日常使用的东西；第三块是<strong>写</strong>，把观察和选择整理成可以复用的判断方法，交给读者自己拿去用。</p>
+        <p>色久美亚州二区二久不追求一年四季换风格，更看重一种颜色能不能陪人过完一整年。我们相信审美的核心不是新奇，而是稳定——稳定地知道什么是好的，稳定地愿意为它花时间。</p>
+        <ul class="about-list">
+          <li>以真实走访为依据的色彩记录，不做拼贴式参考</li>
+          <li>器物入选前至少经历三个月日常使用测试</li>
+          <li>每篇内容标注观察时间、地点与采光条件</li>
+        </ul>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=800&q=80" alt="色久美亚州二区二久编辑在工坊记录染布色彩的工作场景" loading="lazy" width="800" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="palette">
+    <div class="container">
+      <div class="section-head">
+        <h2>色久美亚州二区二久的色彩体系</h2>
+        <p>我们把日常里反复出现的颜色收成四组档案。每组档案不是一张色卡，而是一段可以被使用的经验：它适合什么空间、配什么材质、在什么光线下最耐看。</p>
+      </div>
+      <div class="color-grid">
+        <article class="color-card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="色久美亚州二区二久档案一中青灰色山雾与石墙色彩参考" loading="lazy" width="600" height="375">
+          <div class="color-body">
+            <span class="tag">档案一 · 青灰</span>
+            <h3>青灰：把安静留在墙面上</h3>
+            <p>青灰是色久美亚州二区二久使用频率最高的一组色。它不抢光，却能把木、陶、棉麻的质感托出来。适合采光偏冷的北向房间，也适合用作大面积背景。</p>
+            <div class="swatches" aria-hidden="true">
+              <i style="background:#6f8483"></i><i style="background:#9aaeac"></i><i style="background:#c3d0ce"></i><i style="background:#2f5d62"></i>
+            </div>
+          </div>
+        </article>
+        <article class="color-card">
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=600&q=80" alt="色久美亚州二区二久档案二中赭土与陶器色彩参考" loading="lazy" width="600" height="375">
+          <div class="color-body">
+            <span class="tag">档案二 · 赭土</span>
+            <h3>赭土：器物上的温度来源</h3>
+            <p>赭土色多出现在陶器、砖地、旧木器上。色久美亚亚州二区二久建议把它当点缀色使用，一件陶罐、一块桌旗，就能让整屋的冷暖关系重新平衡。</p>
+            <div class="swatches" aria-hidden="true">
+              <i style="background:#b5793f"></i><i style="background:#c98a4b"></i><i style="background:#d9b48c"></i><i style="background:#8a5a25"></i>
+            </div>
+          </div>
+        </article>
+        <article class="color-card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="色久美亚州二区二久档案三中苔绿与植被色彩参考" loading="lazy" width="600" height="375">
+          <div class="color-body">
+            <span class="tag">档案三 · 苔绿</span>
+            <h3>苔绿：来自湿润季节的底色</h3>
+            <p>苔绿比常规绿色更沉，带一点黄调，适合与藤编、原木、亚麻同场。色久美亚州二区二久常用它处理阳台与窗边，让室内外的过渡更自然。</p>
+            <div class="swatches" aria-hidden="true">
+              <i style="background:#5c6e4f"></i><i style="background:#7d8f68"></i><i style="background:#a8b48e"></i><i style="background:#3d4936"></i>
+            </div>
+          </div>
+        </article>
+        <article class="color-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" alt="色久美亚州二区二久档案四中暮蓝与黄昏光线色彩参考" loading="lazy" width="600" height="375">
+          <div class="color-body">
+            <span class="tag">档案四 · 暮蓝</span>
+            <h3>暮蓝：光线退场前的最后一层</h3>
+            <p>暮蓝接近黄昏天光，饱和度低且偏冷。色久美亚州二区二久建议把它用在灯具、织物、书籍封面上，作为收束整屋色彩的那一笔。</p>
+            <div class="swatches" aria-hidden="true">
+              <i style="background:#3f5a78"></i><i style="background:#5d7d9c"></i><i style="background:#94aec6"></i><i style="background:#25384c"></i>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="journal">
+    <div class="container">
+      <div class="section-head">
+        <h2>色久美亚州二区二久审美手记</h2>
+        <p>这里收录色久美亚州二区二久近期的观察与选品记录。可以按主题筛选，也可以直接搜索关键词，找到你正需要的那一条判断。</p>
+      </div>
+      <div class="search-row">
+        <label for="searchInput" class="skip-link">搜索手记</label>
+        <input id="searchInput" type="search" placeholder="搜索：青灰、器物、光线、街区……">
+        <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="手记主题筛选">
+        <button class="filter-btn active" data-cat="all">全部</button>
+        <button class="filter-btn" data-cat="color">色彩</button>
+        <button class="filter-btn" data-cat="object">器物</button>
+        <button class="filter-btn" data-cat="space">空间</button>
+        <button class="filter-btn" data-cat="place">地域</button>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite"></p>
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-cat="color" data-text="青灰 山雾 墙面 采光 北向">
+          <span class="tag">色彩</span>
+          <h3>青灰为什么在北向房间里更好看</h3>
+          <p>北向房间的光线偏冷且均匀，青灰不会像暖白那样在阴影里发脏。色久美亚州二区二久在三个不同朝向的房间做了同色对比，结论是青灰在冷光下更稳，也更能托住木色。</p>
+          <div class="article-meta">
+            <span>2026-11-18</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢</button>
+          </div>
+        </article>
+        <article class="article-card" data-cat="object" data-text="陶器 赭土 手作 日常使用">
+          <span class="tag">器物</span>
+          <h3>一只赭土色陶罐的三个月使用记录</h3>
+          <p>色久美亚州二区二久把这只陶罐放在厨房、书桌、玄关三个位置各一个月。它最适合的位置其实是玄关：进门第一眼需要一点温度，而赭土色刚好补上这个空缺。</p>
+          <div class="article-meta">
+            <span>2026-10-30</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢</button>
+          </div>
+        </article>
+        <article class="article-card" data-cat="space" data-text="窗边 苔绿 藤编 阳台 过渡">
+          <span class="tag">空间</span>
+          <h3>窗边一平方米的苔绿改造</h3>
+          <p>不需要换家具，只需要一块苔绿坐垫、一只藤编篮和两盆耐阴植物。色久美亚州二区二久认为窗边是室内外色彩过渡带，处理好了，整屋的节奏都会松下来。</p>
+          <div class="article-meta">
+            <span>2026-10-12</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢</button>
+          </div>
+        </article>
+        <article class="article-card" data-cat="place" data-text="街区 老街 染坊 走访 颜色 记录">
+          <span class="tag">地域</span>
+          <h3>在染坊里重新认识蓝色</h3>
+          <p>同一种植物染，不同水质和温度下能出五种蓝。色久美亚州二区二久把这五种蓝并排放在同一块布上，才发现我们平时说的“蓝色”其实粗糙得可怕。</p>
+          <div class="article-meta">
+            <span>2026-09-26</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢</button>
+          </div>
+        </article>
+        <article class="article-card" data-cat="color" data-text="暮蓝 灯光 织物 收束 低饱和">
+          <span class="tag">色彩</span>
+          <h3>用暮蓝收住一屋子的颜色</h3>
+          <p>当墙面、地面、家具都各有颜色时，容易显得散。色久美亚州二区二久的做法是加一件暮蓝织物，让视线有一个安静的落点，而不是继续增加新颜色。</p>
+          <div class="article-meta">
+            <span>2026-09-08</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢</button>
+          </div>
+        </article>
+        <article class="article-card" data-cat="object" data-text="器物 选品 使用测试 耐用 手感">
+          <span class="tag">器物</span>
+          <h3>我们的器物入选标准只有三条</h3>
+          <p>能天天用、坏了能修、放三年不腻。色久美亚州二区二久不看重包装和故事，只看它在你手里是否顺手。这三条标准筛掉了我们看过的一大半器物。</p>
+          <div class="article-meta">
+            <span>2026-08-21</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <h2>色久美亚州二区二久品牌纪事</h2>
+        <p>从一份私人笔记到一组可以被使用的判断方法，这些节点记录了色久美亚州二区二久对颜色这件事的持续投入。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2019 · 春</div>
+          <h3>第一份街区色彩笔记</h3>
+          <p>创始人用三个月时间走完老城区十七条街巷，记录墙面、门窗与晾晒衣物的颜色关系，形成色久美亚州二区二久最早的素材库。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2020 · 秋</div>
+          <h3>首组色彩档案发布</h3>
+          <p>青灰档案上线，首次提出“颜色要放在具体光线里判断”的观点，之后成为色久美亚州二区二久所有内容的基本方法。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2022 · 夏</div>
+          <h3>器物测试计划启动</h3>
+          <p>建立三个月日常使用测试机制，所有入选器物必须经过真实场景使用。色久美亚州二区二久的选品从此不再依赖图片判断。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2024 · 冬</div>
+          <h3>四组色彩档案完整成体系</h3>
+          <p>青灰、赭土、苔绿、暮蓝四组档案相互衔接，覆盖墙面、器物、软装与灯光四个层面，形成可复用的搭配框架。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026 · 冬</div>
+          <h3>线下走访累计三十四次</h3>
+          <p>色久美亚州二区二久完成第三十四次线下走访，足迹包括染坊、陶窑、旧货市场与新建社区，继续为色彩档案补充真实样本。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于色久美亚州二区二久的常见问答</h2>
+        <p>读者问得最多的几个问题，我们整理在这里。如果你想了解更具体的内容，可以在页面底部订阅后留言。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">色久美亚州二区二久的色彩档案适合谁看？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>适合正在装修、布置出租屋、挑选器物，或者单纯想提高日常审美判断力的人。我们尽量不用专业术语，每一组颜色都会说明适合什么空间、什么光线，方便直接拿去对照。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么只做四组颜色，不做得更多？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>色久美亚州二区二久认为颜色不是越多越好。四组档案已经能覆盖大部分日常搭配需求，更重要的是把每一组讲透，让读者真正会用，而不是收藏一堆用不上的色卡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">器物入选后还会继续更新吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>会。我们会在使用半年和一年后各补充一次记录，包括磨损情况、清洁难度和是否仍然愿意留在家里。色久美亚州二区二久希望给出的判断经得起时间检验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容更新频率是怎样的？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>通常每月两到三篇长文，加上不定期的走访短记。色久美亚州二区二久不追求高频更新，更愿意把每一篇写到可以反复查阅的程度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="subscribe">
+        <h2>订阅色久美亚州二区二久月度色讯</h2>
+        <p>每月一封，包含一组色彩观察、一件器物记录和一份可执行的搭配建议。不推销，不刷屏。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" class="skip-link">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>色久美亚州二区二久</h3>
+        <p class="footer-desc">以东方色彩为起点，记录真实生活里的颜色、器物与空间。色久美亚州二区二久相信，好的审美是可以被学习、被复用的。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#palette">色彩体系</a></li>
+          <li><a href="#journal">审美手记</a></li>
+          <li><a href="#timeline">品牌纪事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>色彩档案</h3>
+        <ul>
+          <li><a href="#palette">青灰档案</a></li>
+          <li><a href="#palette">赭土档案</a></li>
+          <li><a href="#palette">苔绿档案</a></li>
+          <li><a href="#palette">暮蓝档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">订阅色讯</a></li>
+          <li><a href="#journal">器物测试</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 色久美亚州二区二久 · 保留所有权利</span>
+      <span>内容基于实地走访与长期使用记录整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  // 手记筛选 + 搜索
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultTip = document.getElementById('resultTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.classList.toggle('hidden', !show);
+      if(show) count++;
+    });
+    if(kw){
+      resultTip.textContent = count > 0
+        ? '找到 ' + count + ' 条与“' + searchInput.value.trim() + '”相关的手记'
+        : '没有找到相关手记，试试“青灰”“器物”或“光线”';
+    } else {
+      resultTip.textContent = '当前显示 ' + count + ' 条手记';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = btn.textContent.replace(/[0-9]/g,'').trim();
+      btn.textContent = liked ? '♥ 已喜欢' : '♡ 喜欢';
+      showToast(liked ? '已加入喜欢列表' : '已取消喜欢');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    subEmail.value = '';
+    showToast('订阅成功，月度色讯将发送至你的邮箱');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
