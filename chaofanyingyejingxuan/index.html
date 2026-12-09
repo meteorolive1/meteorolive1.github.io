@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超凡影业精选片段 | 影视作品与幕后创作精选</title>
+<meta name="description" content="超凡影业精选片段集中呈现超凡影业出品的影视作品高光镜头、幕后创作与演员阵容，带你走进出品方的影像世界。">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1b2a4a;
+    --brand-2:#2f4a7c;
+    --accent:#c9973f;
+    --accent-soft:#f0e0c4;
+    --ink:#1d2330;
+    --muted:#5b6476;
+    --line:#dde2ec;
+    --bg:#f6f8fc;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(27,42,74,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.6vw,16.5px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.35rem,3vw,1.95rem);color:var(--brand)}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--brand-2)}
+  p{margin:0 0 1em}
+  .muted{color:var(--muted)}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(27,42,74,.97);
+    color:#fff;
+    backdrop-filter:blur(8px);
+    box-shadow:0 2px 14px rgba(0,0,0,.15);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;letter-spacing:.06em;font-size:clamp(1rem,2.4vw,1.15rem)}
+  .logo:hover{color:#fff;text-decoration:none}
+  .logo .mark{
+    width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--accent),#e8c37f);
+    color:var(--brand);display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  }
+  nav.menu ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0}
+  nav.menu a{color:#dfe6f5;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+  nav.menu a:hover,nav.menu a:focus{color:#fff;border-bottom-color:var(--accent);text-decoration:none}
+  .nav-actions{display:flex;align-items:center;gap:.6rem}
+  .search-box{display:flex;align-items:center;background:#2c3d63;border-radius:999px;padding:.25rem .4rem .25rem .9rem;border:1px solid #43598a}
+  .search-box input{
+    background:transparent;border:0;color:#fff;font-size:.9rem;width:12ch;padding:.25rem;font-family:inherit;
+  }
+  .search-box input::placeholder{color:#a9b6d3}
+  .search-box input:focus{outline:none}
+  .search-box button{
+    border:0;background:var(--accent);color:var(--brand);font-weight:700;
+    border-radius:999px;padding:.32rem .85rem;cursor:pointer;font-family:inherit;font-size:.85rem;
+  }
+  .search-box button:hover{background:#e8c37f}
+  .burger{
+    display:none;background:transparent;border:1px solid #4a5f8e;color:#fff;
+    border-radius:8px;padding:.4rem .7rem;cursor:pointer;font-size:1rem;
+  }
+  @media (max-width:900px){
+    nav.menu{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#1b2a4a;border-top:1px solid #33456e;padding:.6rem 5vw 1rem;
+    }
+    nav.menu.open{display:block}
+    nav.menu ul{flex-direction:column;gap:.2rem}
+    nav.menu a{display:block;padding:.7rem .2rem;border-bottom:1px solid #2c3d63}
+    .burger{display:block}
+    .search-box input{width:9ch}
+  }
+  @media (max-width:560px){
+    .search-box{display:none}
+    .search-box.force{display:flex;position:absolute;top:100%;left:4vw;right:4vw;background:#22345a;margin:.4rem 0}
+  }
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      linear-gradient(115deg,rgba(20,32,58,.94) 0%,rgba(27,42,74,.86) 45%,rgba(47,74,124,.62) 100%),
+      url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  }
+  .hero-inner{padding:clamp(3rem,8vw,6rem) 0 clamp(2.6rem,6vw,4.5rem);max-width:820px}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--accent-soft);border:1px solid rgba(240,224,196,.5);border-radius:999px;
+    padding:.25rem .9rem;margin-bottom:1.1rem;
+  }
+  .hero h1{color:#fff}
+  .hero p.lead{font-size:clamp(1rem,2.1vw,1.15rem);color:#dbe3f4;max-width:62ch}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.3rem 0 1.8rem;padding:0;list-style:none}
+  .hero-tags li{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    border-radius:999px;padding:.25rem .8rem;font-size:.85rem;color:#e9eef9;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-block;border-radius:999px;padding:.68rem 1.5rem;font-weight:600;
+    border:1.5px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease;
+    cursor:pointer;font-family:inherit;font-size:.95rem;
+  }
+  .btn-primary{background:var(--accent);color:#1b2a4a}
+  .btn-primary:hover{background:#e8c37f;color:#10203d;text-decoration:none;transform:translateY(-2px)}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;transform:translateY(-2px)}
+
+  /* stats strip */
+  .stats{background:var(--brand);color:#fff}
+  .stats .wrap{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    padding:1.6rem 0;
+  }
+  .stat{text-align:center;border-right:1px solid rgba(255,255,255,.14)}
+  .stat:last-child{border-right:0}
+  .stat b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--accent)}
+  .stat span{font-size:.85rem;color:#c8d3e8}
+  @media (max-width:700px){
+    .stats .wrap{grid-template-columns:repeat(2,1fr);gap:1.4rem 1rem}
+    .stat:nth-child(2){border-right:0}
+  }
+
+  /* sections */
+  section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+  section:nth-of-type(even){background:#fff}
+  .section-head{max-width:760px;margin-bottom:2rem}
+  .section-head p{color:var(--muted);margin-bottom:0}
+
+  /* feature list */
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+  .feature{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(27,42,74,.13)}
+  .feature h3{margin-bottom:.45rem}
+  .feature p{margin:0;color:var(--muted);font-size:.95rem}
+  .feature .num{font-weight:800;color:var(--accent);font-size:.85rem;letter-spacing:.16em;display:block;margin-bottom:.5rem}
+
+  /* clip cards */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+    padding:.4rem 1.05rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .grid-clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem}
+  .clip{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+    transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .clip:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(27,42,74,.14)}
+  .clip figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#dde2ec}
+  .clip figure img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+  .clip:hover figure img{transform:scale(1.05)}
+  .clip figure figcaption{
+    position:absolute;left:.6rem;bottom:.6rem;background:rgba(27,42,74,.82);color:#fff;
+    font-size:.72rem;padding:.18rem .65rem;border-radius:999px;letter-spacing:.06em;
+  }
+  .clip-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+  .clip-body h3{font-size:1.08rem;margin-bottom:.4rem}
+  .clip-body p{color:var(--muted);font-size:.92rem;margin:0 0 1rem;flex:1}
+  .clip-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-top:1px dashed var(--line);padding-top:.75rem;font-size:.85rem}
+  .clip-meta .tagline{color:var(--accent);font-weight:600}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .85rem;
+    cursor:pointer;font-family:inherit;font-size:.82rem;color:var(--muted);transition:all .18s ease;
+    display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--brand)}
+  .like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--brand);font-weight:700}
+  .no-result{
+    display:none;text-align:center;color:var(--muted);padding:2.5rem 1rem;
+    border:1px dashed var(--line);border-radius:var(--radius);grid-column:1/-1;
+  }
+
+  /* behind scene split */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .split figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .split .text p{color:var(--muted)}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+  .checklist li{position:relative;padding-left:1.7rem;color:var(--ink);font-size:.95rem}
+  .checklist li::before{
+    content:"◆";position:absolute;left:0;top:0;color:var(--accent);font-size:.8rem;
+  }
+  @media (max-width:820px){.split{grid-template-columns:1fr}}
+
+  /* timeline */
+  .timeline{position:relative;margin-top:1.2rem;padding-left:1.6rem;border-left:2px solid var(--line)}
+  .tl-item{position:relative;padding:0 0 1.9rem 1rem}
+  .tl-item::before{
+    content:"";position:absolute;left:-2.2rem;top:.35rem;width:13px;height:13px;border-radius:50%;
+    background:#fff;border:3px solid var(--accent);
+  }
+  .tl-item h3{margin-bottom:.25rem;font-size:1.05rem}
+  .tl-item .date{color:var(--accent);font-weight:700;font-size:.83rem;letter-spacing:.08em}
+  .tl-item p{margin:.3rem 0 0;color:var(--muted);font-size:.94rem}
+
+  /* team */
+  .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.4rem}
+  .member{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+    transition:transform .2s ease;
+  }
+  .member:hover{transform:translateY(-4px)}
+  .member .avatar{
+    width:74px;height:74px;border-radius:50%;margin:0 auto .8rem;
+    background:linear-gradient(135deg,var(--brand-2),var(--accent));
+    display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.35rem;
+  }
+  .member b{display:block;color:var(--brand)}
+  .member .role{font-size:.83rem;color:var(--accent);font-weight:600;margin-bottom:.4rem}
+  .member p{font-size:.88rem;color:var(--muted);margin:0}
+
+  /* faq */
+  .faq-list{max-width:860px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;font-family:inherit;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand);
+    cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f2f5fb}
+  .faq-q .icon{color:var(--accent);font-weight:800;transition:transform .2s ease;flex:0 0 auto}
+  .faq-item.open .faq-q .icon{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+  .faq-a p{margin:.2rem 0 1rem;color:var(--muted);font-size:.93rem}
+  .faq-item.open .faq-a{max-height:300px}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:var(--brand);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;
+    box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* footer */
+  footer.site{background:#15213b;color:#c4d0e6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;font-size:.92rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+  .foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+  .foot-grid a{color:#c4d0e6}
+  .foot-grid a:hover{color:var(--accent)}
+  .foot-brand .logo{margin-bottom:.7rem}
+  .foot-bottom{
+    margin-top:2rem;padding-top:1.2rem;border-top:1px solid #26355a;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.83rem;color:#8f9dbb;
+  }
+  @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+    display:none;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:120;
+  }
+  #toTop.show{display:grid}
+  #toTop:hover{background:var(--accent);color:var(--brand)}
+
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">超</span>超凡影业</a>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#clips">精选片段</a></li>
+        <li><a href="#craft">创作观察</a></li>
+        <li><a href="#behind">幕后解析</a></li>
+        <li><a href="#team">主创阵容</a></li>
+        <li><a href="#news">影业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索片段" aria-label="搜索精选片段">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainMenu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">超凡影业 · 影像档案</span>
+      <h1 id="heroTitle">超凡影业精选片段</h1>
+      <p class="lead">从都市情感长片到悬疑短剧，从纪录影像到商业广告，超凡影业精选片段以镜头为线索，把散落在素材库里的高光时刻重新编排成一条可以细读的影像长卷。这里有被反复回放的经典段落，也有仍在打磨中的创作雏形，它们共同构成超凡影业对叙事的理解与坚持。</p>
+      <ul class="hero-tags">
+        <li>剧情长片片段</li>
+        <li>悬疑短剧节选</li>
+        <li>纪录影像</li>
+        <li>幕后花絮</li>
+        <li>商业定制</li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#clips">浏览精选片段</a>
+        <a class="btn btn-ghost" href="#behind">了解幕后创作</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="影业数据概览">
+    <div class="wrap">
+      <div class="stat"><b>180+</b><span>影像片段归档</span></div>
+      <div class="stat"><b>26</b><span>签约主创与顾问</span></div>
+      <div class="stat"><b>9</b><span>年度重点作品</span></div>
+      <div class="stat"><b>1.2亿</b><span>片段累计播放</span></div>
+    </div>
+  </div>
+
+  <section id="clips" aria-labelledby="clipsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="clipsTitle">精选片段库：值得反复观看的影像切片</h2>
+        <p>超凡影业精选片段并非简单剪辑合集，而是按叙事类型与影像气质拆分出的可检索档案。你可以用标签筛选，也可以直接搜索片名、人物或场景关键词，找到想再看一遍的那一段。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="片段标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+        <button class="chip" data-filter="情感">情感</button>
+        <button class="chip" data-filter="商业">商业</button>
+      </div>
+
+      <div class="grid-clips" id="clipGrid">
+
+        <article class="clip" data-cat="剧情" data-keywords="长街夜行 都市 长镜头 林岸">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="超凡影业精选片段《长街夜行》中的夜间城市街道长镜头画面" loading="lazy" width="800" height="500">
+            <figcaption>剧情长片 · 3分42秒</figcaption>
+          </figure>
+          <div class="clip-body">
+            <h3>《长街夜行》：一段不喊停的城市长镜头</h3>
+            <p>主角从地铁口走向旧街区，跟随镜头穿过三段街景。导演刻意保留环境的杂音与路人视线，让观众在真实感里感受到角色的孤独。这段片段是超凡影业精选片段中被回看次数最高的剧情类段落之一。</p>
+            <div class="clip-meta">
+              <span class="tagline">导演：林岸</span>
+              <button class="like-btn" type="button" data-likes="1284" aria-pressed="false">♡ <span class="like-num">1284</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="clip" data-cat="悬疑" data-keywords="雾锁回廊 悬疑 短剧 反转 周叙述">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470217957101-da7150b9b681?auto=format&fit=crop&w=800&q=70" alt="超凡影业精选片段《雾锁回廊》中雾气弥漫的走廊场景" loading="lazy" width="800" height="500">
+            <figcaption>悬疑短剧 · 2分18秒</figcaption>
+          </figure>
+          <div class="clip-body">
+            <h3>《雾锁回廊》：在走廊尽头完成第一次反转</h3>
+            <p>短短两分钟的走廊戏，用四组门缝视角与一盏忽明忽暗的灯完成叙事切换。剧本只写了半页，演员的呼吸节奏却成为这段悬疑片段真正的节拍器，最终的反转落在极轻的一句话上。</p>
+            <div class="clip-meta">
+              <span class="tagline">编剧：周叙述</span>
+              <button class="like-btn" type="button" data-likes="967" aria-pressed="false">♡ <span class="like-num">967</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="clip" data-cat="纪录" data-keywords="潮汐之间 纪录 海岸线 影像">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="超凡影业精选纪录片《潮汐之间》中的海岸线与潮水空镜" loading="lazy" width="800" height="500">
+            <figcaption>纪录影像 · 4分06秒</figcaption>
+          </figure>
+          <div class="clip-body">
+            <h3>《潮汐之间》：跟拍一位守堤人四十八小时</h3>
+            <p>摄制组在海岸线上守了两个夜晚，只为拍到退潮后泥滩上的第一道光。这段纪录影像几乎没有解说词，全靠环境声与人物动作推进，是超凡影业精选片段里气质最安静的一段。</p>
+            <div class="clip-meta">
+              <span class="tagline">摄影：苏见川</span>
+              <button class="like-btn" type="button" data-likes="742" aria-pressed="false">♡ <span class="like-num">742</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="clip" data-cat="情感" data-keywords="向晚写信 情感 家庭 信件 灯光">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=70" alt="超凡影业精选片段《向晚写信》中暖色灯光下的书桌与信封" loading="lazy" width="800" height="500">
+            <figcaption>情感短片 · 5分11秒</figcaption>
+          </figure>
+          <div class="clip-body">
+            <h3>《向晚写信》：一封没有寄出的家书</h3>
+            <p>全片围绕一张书桌展开，母女两代人在同一盏灯下读信。表演克制，没有激烈冲突，却在翻页声里完成情绪转折。超凡影业精选片段将它归入情感档案，作为克制表演的教学参考。</p>
+            <div class="clip-meta">
+              <span class="tagline">主演：季安禾</span>
+              <button class="like-btn" type="button" data-likes="1538" aria-pressed="false">♡ <span class="like-num">1538</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="clip" data-cat="商业" data-keywords="城市光影 商业 品牌 城市 定制">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="超凡影业商业定制片段《城市光影》中的高楼与城市天际线" loading="lazy" width="800" height="500">
+            <figcaption>商业定制 · 60秒</figcaption>
+          </figure>
+          <div class="clip-body">
+            <h3>《城市光影》：一分钟内的城市叙事</h3>
+            <p>为城市文化项目定制的品牌影像，用十二个空镜把清晨到深夜串成一天的呼吸。剪辑节奏明快但不过度炫技，旁白只留两句。这段商业片段展示了超凡影业在品牌影像上的控制力。</p>
+            <div class="clip-meta">
+              <span class="tagline">制片：顾以宁</span>
+              <button class="like-btn" type="button" data-likes="611" aria-pressed="false">♡ <span class="like-num">611</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="clip" data-cat="悬疑" data-keywords="第七码头 悬疑 夜戏 雨 对白">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="超凡影业精选片段《第七码头》中雨夜码头的灯光与水面倒影" loading="lazy" width="800" height="500">
+            <figcaption>悬疑短剧 · 3分29秒</figcaption>
+          </figure>
+          <div class="clip-body">
+            <h3>《第七码头》：雨夜里的一场对峙</h3>
+            <p>整段戏在真实雨景中完成，灯光组只用两盏移动光源。演员在湿滑地面上反复走位，最终保留了那条略带摇晃的取景。超凡影业精选片段里的这份“不完美”，反而让悬疑气氛更可信。</p>
+            <div class="clip-meta">
+              <span class="tagline">导演：周叙述</span>
+              <button class="like-btn" type="button" data-likes="833" aria-pressed="false">♡ <span class="like-num">833</span></button>
+            </div>
+          </div>
+        </article>
+
+        <div class="no-result" id="noResult">没有找到匹配的片段，试试更换标签或搜索其他关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="craftTitle">创作观察：一段好片段是怎样被选出来的</h2>
+        <p>超凡影业精选片段有一套内部的挑选标准。它不看流量高低，而看这段影像是否承载了人物关系的转折、是否在视听语言上有所尝试、是否能让观众在看完之后仍然记得某个细节。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <span class="num">01 · 叙事价值</span>
+          <h3>片段必须推动人物关系</h3>
+          <p>我们优先保留那些让角色立场发生微妙变化的段落。哪怕只有十几秒，只要人物在镜头前后不再一样，它就值得被单独归档。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02 · 视听语言</span>
+          <h3>镜头本身要有表达</h3>
+          <p>手持、长镜、固定机位或是空镜，每一种选择都在说话。精选片段会标注拍摄方式与光源条件，方便创作者对照学习。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03 · 情绪记忆</span>
+          <h3>看完还想再想一遍</h3>
+          <p>真正被反复观看的片段，往往留有一处未说尽的地方。我们把它称为情绪记忆点，它可能是一句台词，也可能只是一次停顿。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04 · 制作可信</span>
+          <h3>幕后条件决定成片质感</h3>
+          <p>每个片段都附有制作备注：拍摄周期、预算区间、演员准备时间。真实的限制条件，比任何宣传语更能说明影像的来路。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="behind" aria-labelledby="behindTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="超凡影业剪辑室内的工作场景，屏幕与调色台前的创作人员" loading="lazy" width="900" height="675">
+      </figure>
+      <div class="text">
+        <h2 id="behindTitle">幕后解析：从素材到精选片段的三道工序</h2>
+        <p>一段影像从拍摄素材变成超凡影业精选片段，通常要经过粗剪归档、调色定调、标签标注三道工序。粗剪阶段，剪辑师先按时间线整理全部素材，标出情绪峰值；调色阶段，调色师统一色温与对比，让不同机位的画面落进同一个视觉体系；最后一步是标签，把人物、场景、镜头语言、情绪类型写进档案，方便后续检索。</p>
+        <p>这套流程看似琐碎，却让精选片段具备了可比较性。观众看到的不只是“好看的一分钟”，而是一段可以被拆解、被讨论、被再次使用的影像样本。对内部团队来说，它也是新人快速理解公司审美标准的入口。</p>
+        <ul class="checklist">
+          <li>粗剪归档：按场记单核对素材，标记可用段落</li>
+          <li>调色定调：统一色温、对比与颗粒质感</li>
+          <li>标签标注：人物、场景、镜头语言与情绪类型四维索引</li>
+          <li>复核上线：由导演与制片双签确认后进入片段库</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="teamTitle">主创阵容：让片段成立的那些人</h2>
+        <p>超凡影业精选片段背后是一支分工明确但彼此交叉的创作团队。导演、摄影、剪辑与制片会在同一个工作台上争论一段镜头该留多长，这种讨论本身就是作品的一部分。</p>
+      </div>
+      <div class="team">
+        <div class="member">
+          <div class="avatar" aria-hidden="true">林</div>
+          <b>林岸</b>
+          <div class="role">导演 / 剧情长片</div>
+          <p>偏爱真实场景与自然光，主张让演员在地点里先生活三天再开机。</p>
+        </div>
+        <div class="member">
+          <div class="avatar" aria-hidden="true">周</div>
+          <b>周叙述</b>
+          <div class="role">编剧 / 悬疑短剧</div>
+          <p>擅长在极短篇幅内完成信息错位，认为反转应当服务于人物而非炫技。</p>
+        </div>
+        <div class="member">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <b>苏见川</b>
+          <div class="role">摄影指导 / 纪录影像</div>
+          <p>长期拍摄海岸与城市边缘题材，习惯用固定机位等待环境自己发生。</p>
+        </div>
+        <div class="member">
+          <div class="avatar" aria-hidden="true">顾</div>
+          <b>顾以宁</b>
+          <div class="role">制片人 / 商业定制</div>
+          <p>负责品牌影像与城市文化项目，强调预算透明与拍摄周期可控。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">影业动态：片段库的近期更新</h2>
+        <p>片段库按季度更新，新增内容会同步标注拍摄年份与制作背景。以下为近期归档与创作进展的记录。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="date">2026 · 冬季</span>
+          <h3>《长街夜行》新增未采用机位版本</h3>
+          <p>同一场长镜头保留了两条不同走位的版本，其中一条因路人入画被弃用。此次归档让观众得以对照两种空间调度的差异。</p>
+        </div>
+        <div class="tl-item">
+          <span class="date">2026 · 秋季</span>
+          <h3>悬疑短剧系列完成第三轮片段梳理</h3>
+          <p>《雾锁回廊》与《第七码头》的对峙段落被重新调色，暗部细节有所提升，情绪层次更清楚。</p>
+        </div>
+        <div class="tl-item">
+          <span class="date">2026 · 夏季</span>
+          <h3>纪录影像《潮汐之间》开放幕后素材</h3>
+          <p>摄制组公开了四十八小时守拍期间的环境声录音与场记照片，作为纪录影像创作的辅助资料。</p>
+        </div>
+        <div class="tl-item">
+          <span class="date">2026 · 春季</span>
+          <h3>品牌影像合作计划启动</h3>
+          <p>面向城市文化与公共空间项目开放定制合作，延续《城市光影》的克制叙事风格，优先考虑有真实生活质感的选题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于超凡影业精选片段的观看、使用与合作，这里整理了几类常见疑问。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精选片段可以直接转载使用吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>片段版权归超凡影业所有。个人学习与评论引用可在注明出处的前提下进行，商业使用、二次剪辑与公开放映需要提前联系并获得书面授权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片段库多久更新一次？<span class="icon">+</span></button>
+          <div class="faq-a"><p>常规按季度更新，遇到新作品完成或重要素材整理完毕会临时增补。更新内容会在影业动态板块同步说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交合作或投稿意向？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可通过页面中的搜索框输入“合作”获取提示，或留意影业动态中的合作计划说明。我们更关注有真实质感与清晰叙事目标的选题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片段中的演员信息在哪里查看？<span class="icon">+</span></button>
+          <div class="faq-a"><p>每张片段卡片的标签区会标注导演、编剧或主演信息，完整演职员表随片段详情同步整理，主创阵容板块也有集中介绍。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="mark">超</span>超凡影业</a>
+        <p>以片段为单位的影像档案，记录超凡影业在剧情、悬疑、纪录与品牌影像上的持续创作。</p>
+      </div>
+      <div>
+        <h3>片段分类</h3>
+        <ul>
+          <li><a href="#clips">剧情长片片段</a></li>
+          <li><a href="#clips">悬疑短剧节选</a></li>
+          <li><a href="#clips">纪录影像</a></li>
+          <li><a href="#clips">商业定制</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解影业</h3>
+        <ul>
+          <li><a href="#craft">创作观察</a></li>
+          <li><a href="#behind">幕后解析</a></li>
+          <li><a href="#team">主创阵容</a></li>
+          <li><a href="#news">影业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络与合作</h3>
+        <ul>
+          <li>品牌影像合作：brand@chaofan-studio.example</li>
+          <li>片段授权咨询：license@chaofan-studio.example</li>
+          <li>工作日 10:00 – 18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 超凡影业 · 保留所有权利</span>
+      <span>超凡影业精选片段 · 影像档案持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "超凡影业",
+  "description": "超凡影业精选片段集中呈现剧情、悬疑、纪录与品牌影像的精选段落，并提供幕后创作与主创阵容信息。",
+  "url": "https://www.chaofan-studio.example/",
+  "slogan": "以片段为单位的影像档案",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["剧情长片", "悬疑短剧", "纪录影像", "品牌影像"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mainMenu');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var numEl = btn.querySelector('.like-num');
+      var now = liked ? base + 1 : base;
+      numEl.textContent = now;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已加入你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var clips = Array.prototype.slice.call(document.querySelectorAll('#clipGrid .clip'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    clips.forEach(function(card){
+      var catOK = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var queryOK = !currentQuery || kw.indexOf(currentQuery) !== -1;
+      var show = catOK && queryOK;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    return visible;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentQuery = (searchInput.value || '').trim();
+    var n = applyFilter();
+    if(currentQuery){
+      if(n > 0){
+        showToast('找到 ' + n + ' 个相关片段');
+        document.getElementById('clips').scrollIntoView({behavior:'smooth'});
+      } else {
+        showToast('没有匹配的片段，试试“悬疑”或“纪录”');
+      }
+    }
+  }
+  if(searchBtn){ searchBtn.addEventListener('click', doSearch); }
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      currentQuery = (searchInput.value || '').trim();
+      applyFilter();
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 卡片载入动效（克制） */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'translateY(0)';
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    clips.forEach(function(c){
+      c.style.opacity = '0';
+      c.style.transform = 'translateY(14px)';
+      c.style.transition = 'opacity .45s ease, transform .45s ease, box-shadow .2s ease';
+      io.observe(c);
+    });
+  }
+})();
+</script>
+</body>
+</html>
